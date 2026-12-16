@@ -5,7 +5,7 @@ An end-to-end data analytics project analyzing customer purchasing behavior, seg
 ---
 
 ## 📊 Dashboard Preview
-![Executive Overview Dashboard](assets/dashboard_overview.png)
+(dashboard_overview.png)
 *(Make sure to place your dashboard screenshot inside an `assets/` folder or update the image path accordingly.)*
 
 ---
